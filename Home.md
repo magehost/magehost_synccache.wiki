@@ -1,1 +1,1 @@
-Welcome to the magehost_synccache wiki!
+* [Development](https://github.com/magehost/magehost_synccache/wiki/Development)
